@@ -1,5 +1,5 @@
 # Vynqe Dashboard
-
+live url : https://vynqe-enterprise-dashboard.vercel.app/
 Vynqe Dashboard is a single-page React dashboard for exploring a decision-operations platform. It presents example client, decision, consistency, AI-usage, signal, policy, report, and integration information in a compact administrative interface.
 
 > **Important:** This repository currently implements a front-end demonstration, not a connected production platform. The dashboard reads hard-coded sample records from `src/data/data.js`. It does not call an API, persist changes, authenticate users, or generate downloadable reports. Several controls are visual demonstrations rather than completed actions.
